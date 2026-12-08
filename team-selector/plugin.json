@@ -1,0 +1,11 @@
+{
+  "name": "team-selector",
+  "displayName": "Team Selector",
+  "version": "1.0.0",
+  "description": "Menampilkan pilihan Team (Tim Ngoding, Tim Desain, Tim Riset, Tim Konten, Tim Kantor) di awal percakapan atau saat berganti topik/tugas baru sebelum mengeksekusi.",
+  "suggestedPrompts": [
+    "Pilih Team untuk mengerjakan tugas ini",
+    "Ganti ke Tim Ngoding untuk fitur ini",
+    "Pakai Tim Desain untuk mempercantik tampilan UI"
+  ]
+}

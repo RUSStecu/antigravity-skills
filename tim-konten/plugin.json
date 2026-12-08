@@ -1,0 +1,11 @@
+{
+  "name": "tim-konten",
+  "displayName": "Tim Konten",
+  "version": "1.0.0",
+  "description": "Document creation (PDF/DOCX/PPTX/XLSX), humanizing writing, marketing, and video/presentation workflows.",
+  "suggestedPrompts": [
+    "Haluskan tulisan ini agar terdengar natural dan manusiawi pakai Humanizer",
+    "Buat strategi copywriting dan peluncuran produk pakai Marketing Skills",
+    "Susun dokumen, presentasi, atau skrip video pakai Anthropic Skills, PPT Master & OpenMontage"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "tim-riset",
+  "displayName": "Tim Riset",
+  "version": "1.0.0",
+  "description": "Web/repo/app research, knowledge graphs, recent trend discovery, career ops, and context compression.",
+  "suggestedPrompts": [
+    "Riset topik ini dari sumber terbaru 30 hari terakhir pakai Last 30 Days",
+    "Analisis repositori dan bangun knowledge graph pakai Graphify",
+    "Cari dan evaluasi peluang/dokumen riset pakai Agent Reach & REA"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "tim-ngoding",
+  "displayName": "Tim Ngoding",
+  "version": "1.0.0",
+  "description": "Coding, planning, architecture, and disciplined engineering workflows (Superpowers, Matt Pocock Skills, Ponytail, GStack, BMAD Method, GSD Core).",
+  "suggestedPrompts": [
+    "Rancang arsitektur dan plan fitur baru pakai Superpowers",
+    "Review dan refactor kode TypeScript pakai Matt Pocock Skills",
+    "Jalankan workflow planning BMAD / GSD untuk project ini"
+  ]
+}

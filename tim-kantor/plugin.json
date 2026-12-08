@@ -1,0 +1,11 @@
+{
+  "name": "tim-kantor",
+  "displayName": "Tim Kantor",
+  "version": "1.0.0",
+  "description": "Productivity, concise/token-saving communication, coding discipline, memory patterns, and focus workflows.",
+  "suggestedPrompts": [
+    "Jawab singkat, padat, dan hemat token pakai gaya Caveman",
+    "Terapkan disiplin coding anti-overengineering pakai Karpathy Skills",
+    "Atur workflow kerja fokus dan terstruktur pakai I Have ADHD & ECC"
+  ]
+}
