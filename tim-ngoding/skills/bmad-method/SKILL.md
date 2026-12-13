@@ -7,11 +7,10 @@ description: "Breakthrough Method for Agile AI-Driven Development (roles, specs,
 
 Breakthrough Method for Agile AI-Driven Development (roles, specs, architecture, QA).
 
-This bundle contains **57** sub-skills. When a task matches one below, read its `SKILL.md` file with `read_file` before acting:
+This bundle contains **55** sub-skills. When a task matches one below, read its `SKILL.md` file with `read_file` before acting:
 
 | Sub-skill | Description | File |
 | :--- | :--- | :--- |
-| `acme-arch-review` | Reviews Acme service designs against PostgreSQL 16 RLS, Kafka transactional outbox, and EU data residency rules. Use ... | `~/.gemini/config/plugins/tim-ngoding/skills/bmad-method/subskills/acme-arch-review/SKILL.md` |
 | `bmad` | BMad advisor, router, and installation manager across all installed modules. Use when the user addresses BMad directl... | `~/.gemini/config/plugins/tim-ngoding/skills/bmad-method/subskills/bmad/SKILL.md` |
 | `bmad-advanced-elicitation` | Pushes a draft off its first answer with critique methods and proposes one revision. Use when the user or another ski... | `~/.gemini/config/plugins/tim-ngoding/skills/bmad-method/subskills/bmad-advanced-elicitation/SKILL.md` |
 | `bmad-agent-analyst` | Mary, the Business Analyst. Use when the user asks for Mary, the analyst or the business analyst, wants market or com... | `~/.gemini/config/plugins/tim-ngoding/skills/bmad-method/subskills/bmad-agent-analyst/SKILL.md` |
@@ -65,6 +64,5 @@ This bundle contains **57** sub-skills. When a task matches one below, read its 
 | `m9-audit` | Audits m9 configs. Use for m9. | `~/.gemini/config/plugins/tim-ngoding/skills/bmad-method/subskills/m9-audit/SKILL.md` |
 | `m9-report` | Exports m9 summary. Use for m9. | `~/.gemini/config/plugins/tim-ngoding/skills/bmad-method/subskills/m9-report/SKILL.md` |
 | `missing-trigger` | Generates a thing and writes it to disk for the user. | `~/.gemini/config/plugins/tim-ngoding/skills/bmad-method/subskills/missing-trigger/SKILL.md` |
-| `sample-skill` | Writes an architecture decision record (ADR). Use when the user says "record this decision", "write an ADR" or "we de... | `~/.gemini/config/plugins/tim-ngoding/skills/bmad-method/subskills/sample-skill/SKILL.md` |
 | `sec-threat-model` | Builds threat models for sensitive features. Use when asked to threat model auth, payments, or PII. | `~/.gemini/config/plugins/tim-ngoding/skills/bmad-method/subskills/sec-threat-model/SKILL.md` |
 | `with-trigger` | Generates a thing and writes it to disk. Use when the user asks to scaffold a thing. | `~/.gemini/config/plugins/tim-ngoding/skills/bmad-method/subskills/with-trigger/SKILL.md` |

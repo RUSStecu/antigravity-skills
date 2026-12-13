@@ -7,7 +7,7 @@ description: "Skills resmi Anthropic untuk dokumen (docx, pdf, pptx, xlsx), fron
 
 Skills resmi Anthropic untuk dokumen (docx, pdf, pptx, xlsx), frontend, dan workflow.
 
-This bundle contains **20** sub-skills. When a task matches one below, read its `SKILL.md` file with `read_file` before acting:
+This bundle contains **19** sub-skills. When a task matches one below, read its `SKILL.md` file with `read_file` before acting:
 
 | Sub-skill | Description | File |
 | :--- | :--- | :--- |
@@ -26,7 +26,6 @@ This bundle contains **20** sub-skills. When a task matches one below, read its 
 | `pptx` | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: crea... | `~/.gemini/config/plugins/tim-konten/skills/anthropic-skills/subskills/pptx/SKILL.md` |
 | `skill-creator` | Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a... | `~/.gemini/config/plugins/tim-konten/skills/anthropic-skills/subskills/skill-creator/SKILL.md` |
 | `slack-gif-creator` | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and a... | `~/.gemini/config/plugins/tim-konten/skills/anthropic-skills/subskills/slack-gif-creator/SKILL.md` |
-| `template` | Replace with description of the skill and when Claude should use it. | `~/.gemini/config/plugins/tim-konten/skills/anthropic-skills/subskills/template/SKILL.md` |
 | `theme-factory` | Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc.... | `~/.gemini/config/plugins/tim-konten/skills/anthropic-skills/subskills/theme-factory/SKILL.md` |
 | `web-artifacts-builder` | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologie... | `~/.gemini/config/plugins/tim-konten/skills/anthropic-skills/subskills/web-artifacts-builder/SKILL.md` |
 | `webapp-testing` | Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functio... | `~/.gemini/config/plugins/tim-konten/skills/anthropic-skills/subskills/webapp-testing/SKILL.md` |

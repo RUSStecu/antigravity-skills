@@ -7,7 +7,7 @@ description: "Pipeline produksi video AI & animasi (OpenMontage)."
 
 Pipeline produksi video AI & animasi (OpenMontage).
 
-This bundle contains **93** sub-skills. When a task matches one below, read its `SKILL.md` file with `read_file` before acting:
+This bundle contains **92** sub-skills. When a task matches one below, read its `SKILL.md` file with `read_file` before acting:
 
 | Sub-skill | Description | File |
 | :--- | :--- | :--- |
@@ -100,7 +100,6 @@ This bundle contains **93** sub-skills. When a task matches one below, read its 
 | `video-toolkit` | Create professional videos autonomously using claude-code-video-toolkit — AI voiceovers, image generation, music, tal... | `~/.gemini/config/plugins/tim-konten/skills/openmontage/subskills/video-toolkit/SKILL.md` |
 | `video-translate` | Translate and dub existing videos into multiple languages using HeyGen. Use when: (1) Translating a video into anothe... | `~/.gemini/config/plugins/tim-konten/skills/openmontage/subskills/video-translate/SKILL.md` |
 | `video-understand` | Understand video content locally using ffmpeg frame extraction and Whisper transcription. No API keys needed. Use whe... | `~/.gemini/config/plugins/tim-konten/skills/openmontage/subskills/video-understand/SKILL.md` |
-| `video_toolkit` | Create professional videos autonomously using claude-code-video-toolkit — AI voiceovers, image generation, music, tal... | `~/.gemini/config/plugins/tim-konten/skills/openmontage/subskills/video_toolkit/SKILL.md` |
 | `visual-style` | Create, extract, and apply portable visual design systems via visual-style.md files. Use when: (1) Creating a visual-... | `~/.gemini/config/plugins/tim-konten/skills/openmontage/subskills/visual-style/SKILL.md` |
 | `web-design-guidelines` | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "aud... | `~/.gemini/config/plugins/tim-konten/skills/openmontage/subskills/web-design-guidelines/SKILL.md` |
 | `website-to-video` | Capture a general website/URL and turn it into a HyperFrames video (site tour, showcase, or social clip from the site... | `~/.gemini/config/plugins/tim-konten/skills/openmontage/subskills/website-to-video/SKILL.md` |

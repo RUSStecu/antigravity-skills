@@ -7,15 +7,13 @@ description: "Garry Tan GStack: CEO/Eng review, QA, shipping, benchmark, dan wor
 
 Garry Tan GStack: CEO/Eng review, QA, shipping, benchmark, dan workflow produktif.
 
-This bundle contains **74** sub-skills. When a task matches one below, read its `SKILL.md` file with `read_file` before acting:
+This bundle contains **72** sub-skills. When a task matches one below, read its `SKILL.md` file with `read_file` before acting:
 
 | Sub-skill | Description | File |
 | :--- | :--- | :--- |
-| `alpha` | Fixture dispatcher with a mode table and forced-read references. | `~/.gemini/config/plugins/tim-ngoding/skills/gstack/subskills/alpha/SKILL.md` |
 | `autoplan` | Auto-review pipeline: runs CEO, design, eng and DX reviews in order, auto-deciding. Use for: run all reviews, automat... | `~/.gemini/config/plugins/tim-ngoding/skills/gstack/subskills/autoplan/SKILL.md` |
 | `benchmark` | Web performance regression detection. Use for: web performance benchmark, check page speed. (gstack) | `~/.gemini/config/plugins/tim-ngoding/skills/gstack/subskills/benchmark/SKILL.md` |
 | `benchmark-models` | Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack) | `~/.gemini/config/plugins/tim-ngoding/skills/gstack/subskills/benchmark-models/SKILL.md` |
-| `beta` | Clean fixture tool skill with no forced reads and no mode table. | `~/.gemini/config/plugins/tim-ngoding/skills/gstack/subskills/beta/SKILL.md` |
 | `browse` | Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, ope... | `~/.gemini/config/plugins/tim-ngoding/skills/gstack/subskills/browse/SKILL.md` |
 | `build-check` | Use when coding: run the checks and tests /gstack-ship picks until green. Use for: run the checks, make the tests pas... | `~/.gemini/config/plugins/tim-ngoding/skills/gstack/subskills/build-check/SKILL.md` |
 | `canary` | Post-deploy canary monitoring. Use for: monitor after deploy, canary check. (gstack) | `~/.gemini/config/plugins/tim-ngoding/skills/gstack/subskills/canary/SKILL.md` |
