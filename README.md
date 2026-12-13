@@ -25,3 +25,12 @@ git clone https://github.com/RUSStecu/antigravity-skills.git "$env:USERPROFILE\.
 
 ## Update
 Run `git pull` inside the `plugins` folder above.
+
+> [!WARNING]
+> **Optional Dependencies per Skill**
+> The rules (`AGENTS.md`) and skill guides (`SKILL.md`) work out of the box on Linux, macOS, and Windows. However, some skills that run external tools still require supporting apps installed locally on your machine—for example:
+> - **Office documents (`.docx`, `.pdf`, `.xlsx`, `.pptx`):** Node.js (`npm install -g docx`), Python, LibreOffice, Pandoc, and/or `poppler` (`pdftoppm`).
+> - **Browser debugging:** Chrome / Chromium.
+> - **Video / animation:** FFmpeg and the skill's runtime dependencies.
+>
+> Only install the tools needed for the specific skills you actually use.
