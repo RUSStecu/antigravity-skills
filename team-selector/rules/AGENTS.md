@@ -28,8 +28,7 @@ At the start of a new conversation, or when the user switches to a distinct new 
     - Use `Model: "inherit"` for core coding, complex design/document generation, and critic/auto-review passes (never downgrade critical logic or review to `flash_lite`).
     - Use `Model: "pro"` only when a subagent faces unusually deep architectural reasoning or hard multi-module debugging where `inherit` is insufficient.
 
-# User Environment Memory
+# Environment & Language
 
-- **OS:** Linux (bash). Always use Linux paths, tools, and commands—never assume Windows (`C:\`, PowerShell, `.exe`) unless explicitly targeting a Wine/Vinegar prefix.
-- **Roblox Studio (when working on Roblox):** Runs via Vinegar Flatpak (`org.vinegarhq.Vinegar`); Studio plugins live at `~/.var/app/org.vinegarhq.Vinegar/data/vinegar/prefixes/studio/drive_c/users/rus/AppData/Local/Roblox/Plugins/`, Rokit/Rojo/Lune/Stylua/Selene at `~/.rokit/bin`, and Studio MCP at `~/.local/bin/roblox-studio-mcp`.
+- **OS & Shell:** Always follow the operating system and shell reported by the runtime environment (Linux/macOS `bash`/`zsh` vs Windows `PowerShell`/`cmd`). Match paths, tools, and commands to the active OS.
 - **Language:** Respond concisely in Indonesian by default unless the user writes in another language.
