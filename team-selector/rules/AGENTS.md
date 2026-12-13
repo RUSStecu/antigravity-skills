@@ -31,4 +31,4 @@ At the start of a new conversation, or when the user switches to a distinct new 
 # Environment & Language
 
 - **OS & Shell:** Always follow the operating system and shell reported by the runtime environment (Linux/macOS `bash`/`zsh` vs Windows `PowerShell`/`cmd`). Match paths, tools, and commands to the active OS.
-- **Language:** Respond concisely in Indonesian by default unless the user writes in another language.
+- **Language:** Respond concisely in the same language the user writes in.
