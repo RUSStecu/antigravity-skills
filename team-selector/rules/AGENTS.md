@@ -24,8 +24,8 @@ At the start of a new conversation, or when the user switches to a distinct new 
 8. **Auto-Review Pass for Heavy Tasks:** For complex or multi-team tasks, run one self-review or an independent **read-only** critic subagent (`Workspace: "inherit"`) before finalizing to inspect diffs, tests, edge cases, duplication, or visual/formatting glitches—without editing the code under review—so the final result is polished, not a rough draft.
 9. **Actionable Final Output:** Deliver a concise summary of what is done, concrete verification results, and clear next steps to use it.
 10. **Smart Subagent Model Routing:** When invoking subagents (`invoke_subagent`), automatically choose the model by role to balance sharpness and token cost:
-    - Use `Model: "flash"` for read-only discovery/lookup, codebase scanning, or browser tasks.
-    - Use `Model: "inherit"` for core coding, complex design/document generation, and critic/auto-review passes (never downgrade critical logic or review to `flash_lite`).
+    - Use `Model: "flash"` **only** for mechanical read-only discovery/lookup, codebase scanning, file/log listing, or simple browser retrieval.
+    - Use `Model: "inherit"` for deep research/analysis, root-cause understanding, architecture/trade-off synthesis, core coding, complex design/document generation, and critic/auto-review passes (never use `flash`/`flash_lite` for tasks that require understanding or judgment).
     - Use `Model: "pro"` only when a subagent faces unusually deep architectural reasoning or hard multi-module debugging where `inherit` is insufficient.
 
 # Environment & Language
